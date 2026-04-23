@@ -1,0 +1,6 @@
+{
+  "mobile.resourceTypes": [
+    "bootcamp-milena-2026/components/page"
+  ],
+  "README": "Indicate which page resource types should display the mobile emulators."
+}

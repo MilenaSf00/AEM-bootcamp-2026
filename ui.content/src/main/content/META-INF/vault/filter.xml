@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/bootcamp-milena-2026" mode="merge"/>
+    <filter root="/content/bootcamp-milena-2026" mode="merge"/>
+    <filter root="/content/dam/bootcamp-milena-2026" mode="merge">
+        <exclude pattern="/content/dam/bootcamp-milena-2026(/.*)?"/>
+        <include pattern="/content/dam/bootcamp-milena-2026/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/bootcamp-milena-2026/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/bootcamp-milena-2026" mode="merge"/>
+</workspaceFilter>
